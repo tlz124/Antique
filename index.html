@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeless Treasures - Antique Store</title>
+    <link rel="stylesheet" href="Antique.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1 class="logo">Timeless Treasures</h1>
+                <p class="tagline">Est. 1892</p>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Video -->
+    <section id="home" class="hero">
+        <div class="video-container">
+            <video autoplay muted loop playsinline class="hero-video" id="heroVideo">
+                <source src="2948306-hd_1920_1080_30fps.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="ornament-top"></div>
+            <h2 class="hero-title">Discover the Past</h2>
+            <p class="hero-subtitle">Where Every Item Tells a Story</p>
+            <div class="ornament-bottom"></div>
+            <a href="#gallery" class="cta-button">Explore Our Collection</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="decorative-line"></span>
+                <h2 class="section-title">Our Story</h2>
+                <span class="decorative-line"></span>
+            </div>
+            <div class="about-content">
+                <p class="about-text">
+                    For over a century, Timeless Treasures has been a sanctuary for those who appreciate 
+                    the beauty and craftsmanship of bygone eras. Each piece in our collection has been 
+                    carefully curated, restored with love, and preserved for generations to come.
+                </p>
+                <p class="about-text">
+                    From Victorian furniture to Art Deco jewelry, from antique books to vintage décor, 
+                    we invite you to step into our world where history comes alive and every object 
+                    carries the whispers of its past.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="decorative-line"></span>
+                <h2 class="section-title">Our Collection</h2>
+                <span class="decorative-line"></span>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-index="0">
+                    <div class="gallery-frame">
+                        <img src="istockphoto-2161579475-612x612.webp" alt="Antique shopping experience">
+                        <div class="gallery-overlay">
+                            <span class="view-text">View Details</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="1">
+                    <div class="gallery-frame">
+                        <img src="istockphoto-2204734516-612x612.webp" alt="Vintage collectibles">
+                        <div class="gallery-overlay">
+                            <span class="view-text">View Details</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="2">
+                    <div class="gallery-frame">
+                        <img src="photo-1634853849399-ccb74fbb3097.avif" alt="Classic antique display">
+                        <div class="gallery-overlay">
+                            <span class="view-text">View Details</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="3">
+                    <div class="gallery-frame">
+                        <img src="photo-1696596954470-640e1ff700c3.avif" alt="Antique furniture">
+                        <div class="gallery-overlay">
+                            <span class="view-text">View Details</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="4">
+                    <div class="gallery-frame">
+                        <img src="photo-1698150898510-acc112cdad43.avif" alt="Vintage treasures">
+                        <div class="gallery-overlay">
+                            <span class="view-text">View Details</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="5">
+                    <div class="gallery-frame">
+                        <img src="photo-1758797851668-bb40a878113d.avif" alt="Antique collection">
+                        <div class="gallery-overlay">
+                            <span class="view-text">View Details</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="6">
+                    <div class="gallery-frame">
+                        <img src="premium_photo-1763825006880-7fd204612e8d.avif" alt="Rare antiques">
+                        <div class="gallery-overlay">
+                            <span class="view-text">View Details</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Image Viewing -->
+    <div id="imageModal" class="modal">
+        <span class="modal-close">&times;</span>
+        <div class="modal-content-wrapper">
+            <img class="modal-content" id="modalImage" alt="Enlarged view">
+            <button class="modal-nav prev" aria-label="Previous image">&lsaquo;</button>
+            <button class="modal-nav next" aria-label="Next image">&rsaquo;</button>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="decorative-line"></span>
+                <h2 class="section-title">Our Services</h2>
+                <span class="decorative-line"></span>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">&#9733;</div>
+                    <h3 class="service-title">Curated Selection</h3>
+                    <p class="service-description">
+                        Every piece is hand-selected and authenticated by our expert team.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#9998;</div>
+                    <h3 class="service-title">Restoration Services</h3>
+                    <p class="service-description">
+                        Professional restoration to bring your cherished items back to life.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#128270;</div>
+                    <h3 class="service-title">Appraisals</h3>
+                    <p class="service-description">
+                        Expert appraisals for insurance, estate, and collection purposes.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#9829;</div>
+                    <h3 class="service-title">Personal Consultation</h3>
+                    <p class="service-description">
+                        One-on-one guidance to help you find the perfect piece.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="decorative-line"></span>
+                <h2 class="section-title">Visit Us</h2>
+                <span class="decorative-line"></span>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>Location</h3>
+                        <p>123 Heritage Lane<br>Old Town District<br>Historic City, HC 12345</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Hours</h3>
+                        <p>Tuesday - Saturday: 10:00 AM - 6:00 PM<br>Sunday: 12:00 PM - 5:00 PM<br>Monday: Closed</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Contact</h3>
+                        <p>Phone: (555) 123-4567<br>Email: info@timelesstreasures.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">&copy; 2024 Timeless Treasures. All rights reserved.</p>
+                <p class="footer-tagline">Preserving History, One Treasure at a Time</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Antique.js"></script>
+</body>
+</html>
